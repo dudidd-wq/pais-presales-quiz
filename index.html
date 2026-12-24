@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PAIS · מבחן פריסייל</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1020;--card:#121a30;--line:#243052;--ink:#e8edf8;--mut:#93a0bd;--acc:#2fd3a5;--acc2:#5aa8ff;--bad:#ff6b7a;--warn:#ffc35a}
+*{box-sizing:border-box}
+html,body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#16244a 0,transparent 60%),var(--bg);color:var(--ink);font-family:Heebo,system-ui,sans-serif;min-height:100%}
+.wrap{max-width:760px;margin:0 auto;padding:24px 18px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+.brand{font-weight:800;letter-spacing:.5px;font-size:22px}
+.brand span{color:var(--acc)}
+.tag{font-size:12px;color:var(--warn);border:1px solid #6b5520;border-radius:99px;padding:3px 10px;white-space:nowrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+h1{font-size:26px;margin:0 0 8px}
+h2{font-size:20px;line-height:1.5;margin:6px 0 18px;font-weight:700}
+p{line-height:1.7;color:var(--mut);margin:0 0 14px}
+label{display:block;font-weight:500;margin:8px 0 6px}
+input[type=text]{width:100%;font:inherit;font-size:17px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#0d1428;color:var(--ink)}
+input[type=text]:focus{outline:2px solid var(--acc2);border-color:transparent}
+.btn{font:inherit;font-weight:700;font-size:16px;border:0;border-radius:10px;padding:12px 20px;cursor:pointer;background:var(--acc);color:#04241b}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.meta{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:14px;margin-bottom:6px;gap:8px}
+.stage{color:var(--acc2);font-weight:700}
+.bar{height:6px;background:#0d1428;border-radius:99px;overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc2),var(--acc));width:0;transition:width .3s}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:right;font:inherit;font-size:16px;line-height:1.6;color:var(--ink);background:#0d1428;border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin:0 0 10px;cursor:pointer}
+.opt:hover{border-color:#3a4a78}
+.opt.sel{border-color:var(--acc);background:#0f2a27}
+.opt b{flex:0 0 26px;height:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:13px;color:var(--mut)}
+.opt.sel b{background:var(--acc);color:#04241b;border-color:var(--acc)}
+.score{font-size:64px;font-weight:800;line-height:1;margin:6px 0}
+.pass{color:var(--acc)} .fail{color:var(--bad)}
+table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:15px}
+td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}
+td:last-child{white-space:nowrap}
+th{color:var(--mut);font-weight:500}
+.rev{border-top:1px solid var(--line);padding:14px 0}
+.rev .q{font-weight:700;margin-bottom:6px;line-height:1.6}
+.rev .you{color:var(--bad)} .rev .ok{color:var(--acc)}
+.rev .ex{color:var(--mut);font-size:14px;margin-top:4px;line-height:1.6}
+.foot{color:#5f6b88;font-size:12px;text-align:center;margin-top:24px}
+.hide{display:none}
+.cert{border:1px dashed #33406a;border-radius:12px;padding:14px;margin-top:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="top"><div class="brand">PAIS <span>·</span> מבחן פריסייל</div><div class="tag">פנימי · וואן־הראל · לא להפצה</div></div>
+
+ <div id="sStart" class="card">
+  <h1>מבחן סיכום: הדרכת פריסייל, חלק א׳</h1>
+  <p>20 שאלות אמריקאיות על כל החומר עד כה, בחמישה שלבים: הסיפור והמוצרים, הפלטפורמה והמודלים, אבטחת מידע ובקרות, פריסה ומכירה, Compass ו־CodeBridge.</p>
+  <p>לכל שאלה תשובה נכונה אחת. אין משוב במהלך המבחן, ואין חזרה לשאלה קודמת. בסוף תקבלו ציון ופירוט לפי שלבים. הציון נרשם ונשלח לדודי, וכל ניסיון נספר. ציון עובר: 80.</p>
+  <label for="nm">שם מלא</label>
+  <input id="nm" type="text" autocomplete="name" placeholder="השם שלך">
+  <div class="row"><button id="go" class="btn" disabled>התחלת המבחן</button></div>
+ </div>
+
+ <div id="sQuiz" class="card hide">
+  <div class="meta"><span class="stage" id="stg"></span><span id="cnt"></span></div>
+  <div class="bar"><i id="pb"></i></div>
+  <h2 id="qt"></h2>
+  <div id="opts"></div>
+  <div class="row"><button id="nx" class="btn" disabled>הבא</button></div>
+ </div>
+
+ <div id="sWait" class="card hide"><p id="wt"></p><button id="retry" class="btn hide">ניסיון נוסף</button></div>
+
+ <div id="sEnd" class="card hide">
+  <div class="cert">
+   <div class="meta"><span id="who"></span><span id="when"></span></div>
+   <div class="score" id="sc"></div>
+   <div id="verdict" style="font-weight:700;font-size:18px"></div>
+   <table id="tb"><thead><tr><th>שלב</th><th>נכונות</th></tr></thead><tbody></tbody></table>
+  </div>
+  <div class="row">
+   <button id="again" class="btn ghost">מבחן חוזר</button>
+  </div>
+  <div id="review" style="margin-top:18px"></div>
+ </div>
+
+ <div class="foot">PAIS · Private AI Solutions · וואן־הראל. המבחן מבוסס על שלושת מפגשי הדרכת הפריסייל, דצמבר 2026.</div>
+</div>
+<script>
+var API="https://script.google.com/macros/s/AKfycbyYUD_YFlh8iov1sKc6wWN2r-mothCTObSsWwJ0sPETH7tOlfs068fmiPvsixzhecHH/exec";
+var STAGES=["הסיפור ושלושת המוצרים","הפלטפורמה, התשתית והמודלים","אבטחת מידע ובקרות","פריסה, InsightVault ומכירה","Compass, CodeBridge ומשילות"];
+var Q=[{"s": 1, "q": "כיצד הוצג בהדרכה המושג Shadow AI?", "a": ["מודל AI שרץ ברקע על תחנות העבודה בלי ידיעת מחלקת ה־IT, ואוסף מהן נתונים לענן", "מתקפה שבה תוקף מזריק הוראות נסתרות למודל השפה", "שימוש ב־AI רק בסביבות פיתוח, בלי בקרה ב־Production", "עובדים שמשתמשים בכלי AI בענן כי הארגון לא החליט ולא נתן להם חלופה"]}, {"s": 1, "q": "איזה צירוף נתונים מסקר KPMG שהוצג הוא הנכון?", "a": ["66% משתמשים בניגוד למדיניות, 48% העלו מידע רגיש, 44% סומכים על התשובה בלי לבדוק", "44% משתמשים בניגוד למדיניות, 66% העלו מידע רגיש, 48% סומכים על התשובה בלי לבדוק", "48% משתמשים בניגוד למדיניות, 44% העלו מידע רגיש, 66% סומכים על התשובה בלי לבדוק", "44% משתמשים ב־AI בניגוד למדיניות, 48% העלו מידע רגיש, 66% סומכים על התשובה בלי לבדוק"]}, {"s": 1, "q": "מה הרעיון המרכזי של PAIS, כפי שמציגים אותו ללקוח?", "a": ["להביא את יכולת ה־AI אל המידע, במקום להוציא את המידע אל ה־AI", "לאמן מודל ייעודי על כל המידע של הארגון", "להחליף את כלי הענן בצ׳אט ארגוני זול יותר", "להצפין את המידע בצד הלקוח לפני שהוא נשלח לכלי AI בענן, כך שהספק לא רואה אותו"]}, {"s": 1, "q": "לקוח מעוניין רק ב־Compass. מה נכון?", "a": ["Compass מגיע תמיד יחד עם InsightVault כברירת מחדל, כי שניהם יושבים על אותה שכבת אבטחה ואינטגרציה", "כל מוצר דורש תשתית נפרדת ותהליך אישור אבטחה נפרד, כי כל אחד מהם ניגש לסוג מידע אחר", "אפשר למכור Compass רק אחרי ש־InsightVault כבר מותקן אצל הלקוח", "כל מוצר נמכר לפי הצורך, והאבטחה, האינטגרציה והתשתית משותפות, ולכן לא פותחים את דיון האבטחה מחדש לכל מוצר"]}, {"s": 2, "q": "PAIS מתארחת על GPU שכבר קיים אצל הלקוח. מה תנאי הסף?", "a": ["ה־GPU מוקצה ב־Passthrough ישירות ל־VM של PAIS, לא משאב משותף ולא vGPU", "GPU משותף עם VM אחרים, בתנאי שמוגדרת ל־PAIS עדיפות", "vGPU מספיק, בתנאי שמוקצים ל־PAIS לפחות 48GB זיכרון מכל כרטיס", "חובה שרת פיזי עם RHEL, וירטואליזציה לא נתמכת"]}, {"s": 2, "q": "מהן דרישות המינימום כדי להתחיל על תשתית GPU קיימת?", "a": ["L40S בודד והקצאה של 128GB זיכרון, ו־H100 מומלץ רק מעל מאה משתמשים", "RTX 6000 בודד והקצאה של 256GB זיכרון. H100 אפשר, L40S חלש מדי", "שני RTX 6000 והקצאה של 512GB זיכרון. L40S מספיק לפיילוט", "H100 בלבד. RTX 6000 לא נתמך בתשתית קיימת"]}, {"s": 2, "q": "איזו רשימה מתארת נכון את המודלים ש־PAIS עובדת איתם היום?", "a": ["Inkling, Qwen, Gemma, GPT-OSS", "Gemma, GPT-OSS, Qwen, Nemotron", "Inkling, Nemotron, Gemma, GPT-OSS", "Nemotron, Llama, Mistral, DeepSeek"]}, {"s": 2, "q": "כיצד הידע של הארגון נכנס לתשובות של PAIS?", "a": ["כל המסמכים הרלוונטיים נשלחים במלואם בתוך ה־Prompt של כל שאלה", "המודל מאומן מחדש כל לילה על המסמכים החדשים", "המודל לא מאומן על המידע. הידע יושב ב־Vector DB וב־Knowledge Graph, והמשתמש עובד מול מנוע השאילתות", "המודל עובר Fine-tuning על מסמכי הארגון בזמן ההתקנה, ולכן התשובות עקביות בין משתמשים"]}, {"s": 3, "q": "שני משתמשים שואלים את אותה שאלה ומקבלים תשובות שונות. מה ההסבר הנכון?", "a": ["משתמש בתפקיד בכיר מקבל תשובה מלאה יותר, כי ההרשאה נקבעת לפי התפקיד שלו ב־Active Directory", "מודל השפה אקראי, ולכן כל הרצה מייצרת ניסוח אחר", "כל משתמש עובד מול מודל אחר שנבחר לפי הפרופיל שלו, ולכן גם הסגנון וגם התוכן שונים", "קודם נבדק שהשאלה בתחום שהמשתמש מורשה אליו, השליפה היא רק ממקורות שמותר לו לראות, ורק אז המודל מקבל את החומר המסונן"]}, {"s": 3, "q": "משתמש הושבת ב־Active Directory באמצע שיחה עם המערכת. מה יקרה?", "a": ["ה־Token נבדק מחדש בכל בקשה, ולכן הוא לא יקבל כבר את התשובה הבאה", "החסימה תיכנס לתוקף רק אחרי שה־CISO יאשר אותה בדשבורד", "השינוי ייכנס לתוקף בסנכרון הלילי מול ה־AD", "הוא ימשיך לקבל תשובות עד סוף הסשן הנוכחי, ואז החסימה תיכנס לתוקף"]}, {"s": 3, "q": "Domain Admin שואל שאלה על תיק שאין לו הרשאת תוכן אליו. מה יקרה?", "a": ["הוא יקבל תשובה מלאה, כי Domain Admin רואה הכול", "הוא לא יקבל תשובה מהתיק: תפקיד לא נותן הרשאה לתוכן", "הוא יקבל את רשימת המקורות, בלי התוכן עצמו", "הוא יקבל תשובה עם השחרה אוטומטית של הפרטים הרגישים, לפי מדיניות ההשחרה"]}, {"s": 3, "q": "כיצד בנוי הקישור למקור שמופיע בתשובה?", "a": ["קישור קבוע לתיקייה המשותפת שבה נמצא המסמך", "קישור חתום, תקף לדקה אחת ולשימוש אחד, וכל שכבה בודקת שוב את ההרשאה", "קישור פתוח למסמך במערכת המקור, וכל שימוש בו נרשם ב־Audit Trail", "קישור שתקף לכל אורך הסשן של המשתמש"]}, {"s": 4, "q": "לקוח שואל: ״מה יקרה אם נפסיק לשלם?״ מה התשובה הנכונה?", "a": ["המידע והאינדקסים נמחקים אוטומטית בסוף התקופה", "המערכת ננעלת מרחוק עד חידוש התשלום", "המערכת ממשיכה לעבוד בלי עדכונים, פאצ׳ים ועדכוני מודל, והמידע, משקלי המודל והאינדקסים נשארים אצלו", "המערכת עוברת למצב קריאה בלבד אחרי 30 יום, והמידע ומשקלי המודל נשארים אצל הלקוח"]}, {"s": 4, "q": "לקוח אומר: ״קודם נעשה אגם נתונים, ואחר כך נדבר על AI.״ מה התשובה?", "a": ["מתחילים ממודול OCR, ורק אחריו בונים את אגם הנתונים", "נכון: בלי אגם נתונים PAIS לא יכולה להצליב בין מערכות, ולכן זה שלב חובה", "לא צריך: מתחברים לכל המערכות כמו שהן, בלי להשטיח את המידע, ומקבלים תשובה מלאה", "PAIS בונה את אגם הנתונים כשלב ראשון בפרויקט"]}, {"s": 4, "q": "כיצד נכון להתחיל מכירה של InsightVault?", "a": ["שואלים את מקבל ההחלטות מה האתגר העסקי שלו. PAIS שומעת אותו יחד איתנו ומביאה MVP תוך כשבוע", "מציעים פיילוט גנרי לכל עובדי הארגון, ורק אחרי שרואים במה הם משתמשים מגדירים Use Case", "מציגים את מחשבון ה־Sizing ומציעים שרת שמתאים למספר המשתמשים", "פותרים בעצמנו את האתגר העסקי, ואז מציגים ללקוח את הפתרון"]}, {"s": 4, "q": "ללקוח יש מערכת פנימית בלי API ובלי MCP. כיצד InsightVault מתחבר אליה?", "a": ["אי אפשר לחבר מערכת כזאת, והיא נשארת מחוץ למנוע המחקר", "מחברים אליה MCP פתוח מהאינטרנט, בתצורה הרגילה שלו", "PAIS בונה MCP בהתאמה אישית שמדמה משתמש ומתרגם שאלה בשפה טבעית לפעולות במסכים", "מייצאים ממנה קבצים כל לילה לתיקייה שהמנוע סורק, וההרשאות נלקחות מה־Active Directory"]}, {"s": 5, "q": "מפתח מבקש מ־Compass לשמור API Key בתוך הקוד. מה Compass עושה?", "a": ["שומר את ה־API Key אם המפתח מאשר שזו סביבת פיתוח", "לא נותן, מציע את הדרך הנכונה וגם בונה אותה", "שומר את ה־API Key ושולח התראה לצוות האבטחה", "מסרב ועוצר את המשימה, בלי להציע חלופה"]}, {"s": 5, "q": "מהם שלושת המסרים של Compass מול ה־CISO?", "a": ["הצפנה, גיבוי ושחזור", "זמינות, שרידות וביצועים", "מהירות פיתוח, דיוק וחיסכון בעלויות", "משילות, אכיפה ועקיבות"]}, {"s": 5, "q": "מה נכון לגבי עבודה אוטונומית של Compass?", "a": ["יש Agent Mode מלא שמעביר קוד ל־Production, ובמקרה של תקלה ה־Audit Trail מאפשר Rollback", "אין Agent Mode מלא: תמיד יש אדם שמאשר, וה־Audit מוודא שקוד לא עובר הלאה לפני שכל השלבים בוצעו", "Agent Mode מלא מותר רק ב־Sandbox שמחובר לאינטרנט", "המפתח בוחר אם לעבוד ב־Agent Mode מלא לפי המשימה, וסוכן האבטחה בודק את הקוד בסוף"]}, {"s": 5, "q": "מה מבדיל את CodeBridge מהמרות ש־Compass כבר יודע לעשות?", "a": ["Compass ממיר בין גרסאות ושפות. CodeBridge מיועד ל־Legacy: קודם מתעד את ה־Business Logic, מגדירים יעד עם הארכיטקטים, ורק אז ממירים", "CodeBridge ממיר אוטומטית ישר ל־Cloud Native, ואת ה־Business Logic מתעדים אחרי ההמרה", "אין הבדל: CodeBridge הוא שם מסחרי ל־Compass בפרויקטי המרה", "CodeBridge מיועד רק להמרות בין שפות מודרניות, כמו מ־.NET ל־Python, ו־Compass מטפל ב־Legacy"]}];
+function $(i){return document.getElementById(i)}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var name="",order=[],ans=[],k=0,pick=-1,started=0;
+$('nm').oninput=function(){$('go').disabled=this.value.trim().length<2};
+$('nm').onkeydown=function(e){if(e.key==='Enter'&&!$('go').disabled)$('go').click()};
+$('go').onclick=function(){
+ name=$('nm').value.trim();started=Date.now();
+ order=[];for(var s=1;s<=5;s++){order=order.concat(shuf(Q.map(function(q,i){return i}).filter(function(i){return Q[i].s===s})))}
+ order=order.map(function(i){var p=shuf([0,1,2,3]);return {i:i,p:p}});
+ ans=[];k=0;$('sStart').classList.add('hide');$('sQuiz').classList.remove('hide');show();
+};
+function show(){
+ var o=order[k],q=Q[o.i];pick=-1;$('nx').disabled=true;
+ $('stg').textContent='שלב '+q.s+' מתוך 5 · '+STAGES[q.s-1];
+ $('cnt').textContent='שאלה '+(k+1)+' מתוך '+order.length;
+ $('pb').style.width=(k/order.length*100)+'%';
+ $('qt').textContent=q.q;
+ var box=$('opts');box.innerHTML='';
+ o.p.forEach(function(ai,n){var b=document.createElement('button');b.className='opt';b.type='button';
+  b.innerHTML='<b>'+'אבגד'[n]+'</b><span></span>';b.querySelector('span').textContent=q.a[ai];
+  b.onclick=function(){pick=ai;[].forEach.call(box.children,function(c){c.classList.remove('sel')});b.classList.add('sel');$('nx').disabled=false};
+  box.appendChild(b)});
+ $('nx').textContent=k===order.length-1?'סיום והצגת הציון':'הבא';
+ window.scrollTo(0,0);
+}
+$('nx').onclick=function(){ans[order[k].i]=pick;k++;if(k<order.length)show();else send()};
+function send(){
+ var secs=Math.round((Date.now()-started)/1000);
+ $('sQuiz').classList.add('hide');$('sWait').classList.remove('hide');$('wt').textContent='בודק את התשובות...';$('retry').classList.add('hide');
+ fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:name,answers:ans,seconds:secs})})
+ .then(function(r){return r.json()}).then(function(r){if(!r.ok)throw 0;end(r)})
+ .catch(function(){$('wt').textContent='לא הצלחנו לקבל את הציון. התשובות שלך שמורות בדף, אל תסגרו אותו. בדקו את החיבור ונסו שוב.';$('retry').classList.remove('hide')});
+}
+$('retry').onclick=send;
+function end(r){
+ $('sWait').classList.add('hide');$('sEnd').classList.remove('hide');
+ $('who').textContent=name;
+ var d=new Date();$('when').textContent=d.toLocaleDateString('he-IL')+' · '+d.toLocaleTimeString('he-IL',{hour:'2-digit',minute:'2-digit'});
+ $('sc').textContent=r.score;$('sc').className='score '+(r.pass?'pass':'fail');
+ $('verdict').textContent=(r.pass?'עבר':'לא עבר')+' · '+r.right+' תשובות נכונות מתוך '+r.total;
+ var tb=$('tb').querySelector('tbody');tb.innerHTML='';
+ STAGES.forEach(function(s,i){var tr=document.createElement('tr');tr.innerHTML='<td></td><td></td>';tr.children[0].textContent=(i+1)+'. '+s;tr.children[1].textContent=r.per[i]+' מתוך 4';tb.appendChild(tr)});
+ var weak=STAGES.filter(function(s,i){return r.per[i]<4});
+ $('review').textContent=weak.length?'כדאי לחזור על: '+weak.join(' · '):'כל הכבוד, ענית נכון על הכול.';
+ window.scrollTo(0,0);
+}
+$('again').onclick=function(){$('sEnd').classList.add('hide');$('sStart').classList.remove('hide');$('nm').value=name;$('go').disabled=false};
+</script>
+</body>
+</html>
